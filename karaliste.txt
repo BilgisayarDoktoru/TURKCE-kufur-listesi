@@ -1,0 +1,335 @@
+# Türkçe Küfür ve Hakaret Listesi
+# Sadece tek başına kullanıldığında küfür olan kelimeler
+# "imalat" içinde "mal" geçse de bu listede sadece "mal" var
+# Kod kelime kelime böldüğü için "imalat" yakalanmaz
+
+# ============================================================
+# TEMEL KÜFÜRLER
+# ============================================================
+amk
+amq
+a.m.k
+oç
+oğ
+oç
+piç
+pic
+piçlik
+sik
+s1k
+s!k
+s*k
+sikerim
+sikeyim
+sikiş
+sikişmek
+siktir
+siktirin
+siktirip
+siktirgit
+siktirgel
+siktirilmiş
+sikilmiş
+sikilmek
+sikiyor
+sikik
+sikici
+orospu
+orsp
+or0spu
+orosbuçocuğu
+orospuçocuğu
+kahpe
+kahpelik
+kaltak
+kaltaklık
+ibne
+ibneler
+ibnece
+göt
+g0t
+g.ö.t
+götlek
+götoğlanı
+götveren
+götten
+pezeveng
+pezevenk
+pezo
+pezevenklik
+yarrak
+yarak
+y4rak
+yarrağa
+yarrağı
+göğüs
+göğüsler
+amcık
+amcik
+am
+fahişe
+fahise
+fahişelik
+sürtük
+sürtuk
+sürtüklük
+orospu
+# ============================================================
+# HAFİF KÜFÜR / ARGO
+# ============================================================
+mal
+m4l
+mal!
+aptal
+aptallık
+gerizekalı
+gerzek
+gerzeklik
+salak
+salaklık
+dangalak
+dangalaklık
+beyinsiz
+beyinsizlik
+haysiyetsiz
+haysiyetsizlik
+manyak
+manyaklık
+deli
+dingil
+dingos
+şerefsiz
+şerefsizlik
+alçak
+alçaklık
+aşağılık
+aşağılıklar
+it
+itoğluit
+köpek
+köpeklik
+eşek
+eşeklik
+eşşek
+eşşeklik
+domuz
+domuzluk
+hınzır
+hınzırlık
+hayvan
+hayvanlık
+canavar
+canavarlar
+rezil
+rezillik
+rezalet
+kepaze
+kepazeli
+kepazece
+kepazeler
+maskara
+maskaralık
+soysuz
+soysuzluk
+namussuz
+namussuzluk
+adi
+adice
+adilik
+alık
+alıklık
+avanak
+avanaklık
+bön
+bönlük
+ahmak
+ahmaklık
+budala
+budalaca
+budalalar
+düşük
+düşükler
+dürzü
+dürzülük
+efes
+göbelek
+göbeleği
+hoppa
+hoppaca
+ipsiz
+ipsizlik
+keriz
+kerizlik
+kerizce
+kıro
+kıroğlu
+kıroluk
+kıt
+kıtlık
+loş
+mankafa
+mankafaca
+mankafalar
+moruk
+moruklar
+nobran
+nobranlık
+obur
+oburluk
+odun
+odunluk
+ot
+otluk
+özürlü
+pısırık
+pısırıklık
+şaşkın
+şaşkınlık
+şaşmal
+şıllık
+şıllıklar
+tipsiz
+tipsizlik
+topal
+topallık
+uyuz
+uyuzluk
+vıcık
+yoz
+yozluk
+züppe
+züppelik
+züppece
+# ============================================================
+# CİNSEL İÇERİKLİ
+# ============================================================
+götten
+sikişme
+sikişmek
+sikilmek
+sikiyor
+sikiyorum
+sikiyorsun
+sikiyoruz
+sikiyorlar
+yarrağa
+yarrağı
+yarrak
+götlek
+götlük
+# ============================================================
+# DİN VE AİLEYE YÖNELİK HAKARET
+# ============================================================
+ibnenin
+orospu
+orospunun
+kahpenin
+anasını
+ananı
+babanı
+ananızı
+babanızı
+# ============================================================
+# İNGİLİZCE KAYNAKLI ARGO (Türkçe kullanımda)
+# ============================================================
+fak
+fck
+fck
+fuq
+bitch
+bastard
+asshole
+# ============================================================
+# LEETSPEAK / KASITLI YANLIŞ YAZIM VARYANTLARI
+# ============================================================
+4ptal
+4ptallık
+g3rzekalı
+g3rzek
+s4lak
+m4nyak
+h4yvan
+3şek
+d0muz
+k0pek
+1bne
+p1ç
+# ============================================================
+# TEKERLEMELİ / UZATILMIŞ FORMLAR (regex yerine kök bazlı)
+# NOT: Kod Levenshtein ile zaten yakalar, bu liste kökleri içerir
+# ============================================================
+aptal
+gerzek
+salak
+mal
+ibne
+orospu
+kahpe
+# ============================================================
+# HAKARET İÇEREN BİLEŞİK KALIPLAR
+# ============================================================
+gerizekalı
+dangalak
+zürzük
+zürzüklük
+şerefsiz
+namussuz
+ipsiz
+soysuz
+haysiyetsiz
+karaktersiz
+onursuz
+onursuzluk
+ahlaksız
+ahlaksızlık
+edepsiz
+edepsizlik
+terbiyesiz
+terbiyesizlik
+arsız
+arsızlık
+utanmaz
+utanmazlık
+yüzsüz
+yüzsüzlük
+pişkin
+pişkinlik
+küstah
+küstahlık
+saygısız
+saygısızlık
+görgüsüz
+görgüsüzlük
+nezaketsiz
+kaba
+kabalık
+densiz
+densizlik
+# ============================================================
+# EK ARGO
+# ============================================================
+puşt
+pust
+lavuk
+çomar
+çomarlık
+bok
+boktan
+boktan
+bokhead
+bokluk
+pislik
+pislikler
+çirkef
+çirkeflık
+murdarlık
+kirli
+kirliler
+süprüntü
+süprüntüler
+çöp
+çöpler
+leş
+leşler
+pislik
+pis
